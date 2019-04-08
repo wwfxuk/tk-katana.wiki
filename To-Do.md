@@ -1,1 +1,1 @@
-Check out the [Projects](ttps://github.com/wwfxuk/tk-katana/projects) page for this repository!
+Check out the [Projects](https://github.com/wwfxuk/tk-katana/projects) page for this repository!
