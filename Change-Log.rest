@@ -1,3 +1,11 @@
+v0.1.0+wwfx.1.2.2 (11 Apr 2019)
+-------------------------------
+
+* Logging in `engine.py`
+*￼ Plugin-logger in `ShotgunAssetPlugin`
+*￼ Remove print/refactor to python 3 print
+*￼ Remove unused, e.g. `_non_pane_menu_callback_wrapper`
+
 v0.1.0+wwfx.1.2.1 (10 Apr 2019)
 -------------------------------
 
