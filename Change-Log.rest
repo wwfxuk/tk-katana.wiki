@@ -1,3 +1,10 @@
+v0.1.0+wwfx.1.2.3 (12 Apr 2019)
+-------------------------------
+
+* Cheeky icons for "Jump to" menu actions
+*￼ Removed `os.system`, using unified open with `QDesktopService.openUrl()`
+*￼ Fixed pre-mature call to generate Shotgun menu
+
 v0.1.0+wwfx.1.2.2 (11 Apr 2019)
 -------------------------------
 
