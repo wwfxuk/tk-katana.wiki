@@ -1,17 +1,29 @@
 .. warning::
-
     **CURRENTLY INCOMPLETE**
 
     Ideally, this would be as informative as the
     excellent `tk-natron's README`_
 
+   .. code-block:: This line is just for fixing GitHub Wiki's warning rendering
+
 After `taking over the project configurations`_ (`see also here`_):
 
 1. Go to where you installed the project configurations.
-2. Copy/integrate the `yml` files in the `config` folder into the `config`
-   folder.
+2. Copy/integrate the ``yml`` files in the ``config`` folder into the
+   ``config`` folder.
+
+   Relative to the below picture:
+
+   - ``config/core/templates.yml`` goes into "Templates" ``templates.yml``
+   - ``config/env/*`` goes into "Artist Environments" folders
+
+   .. image:: https://raw.githubusercontent.com/shotgunsoftware/developer.shotgunsoftware.com/846e31710bd386715a3330511fe8607786081424/docs/images/toolkit/learning-resources/tutorial/image_11.png
+      :scale: 50 %
+
 3. Cache the updated the apps/framework/engine locations using the
-   ``tank cache_apps`` command in the project configurations folder:
+   ``tank cache_apps`` command in the project configurations folder.
+
+   Relative to the above image, it is the "Tank command" executable/program.
 
    .. code-block:: bash
 
