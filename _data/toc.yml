@@ -1,0 +1,25 @@
+# This file holds the table of contents for the site
+#
+# For documentation, see https://developer.shotgunsoftware.com/tk-doc-generator/authoring/toc/
+# Names are substituted by "docs/_data/{LANGUAGE}/toc_text.yml"
+#
+- caption: toc
+  children:
+  - page: authors
+  - page: change-log
+  - page: installation
+  - page: to-do
+
+- caption: github
+  children:
+    - text: github-repo
+      url: https://github.com/wwfxuk/tk-katana
+
+    - text: github-releases
+      url: https://github.com/wwfxuk/tk-katana/releases
+
+    - text: github-network
+      url: https://github.com/wwfxuk/tk-katana/network
+
+    - text: github-pages
+      url: https://github.com/wwfxuk/tk-katana/tree/gh-pages

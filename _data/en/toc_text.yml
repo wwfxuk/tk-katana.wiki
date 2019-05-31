@@ -1,0 +1,11 @@
+# Translated text strings used by the table of contents
+#
+# For documentation, see https://developer.shotgunsoftware.com/tk-doc-generator/authoring/toc/
+#
+toc: Table of Contents
+
+github: GitHub Links
+github-repo: Repository
+github-releases: Releases
+github-network: Commits graph across known forks
+github-pages: Generated HTML branch
